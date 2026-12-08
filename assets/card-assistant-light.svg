@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="200" viewBox="0 0 580 200" role="img" aria-label="Inside Assistant">
+<rect x="0.5" y="0.5" width="579" height="199" rx="12" fill="#ffffff" stroke="#e2e4ea"/>
+<text x="28" y="42" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#141821">Inside Assistant</text>
+<text x="552" y="42" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#4b5468">internal · retired</text>
+<text x="28" y="72" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#4b5468">Company assistant on WhatsApp, web and Lark.</text>
+<text x="28" y="128" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#2456f0">8-10</text><text x="28" y="150" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#4b5468">daily users</text><text x="208" y="128" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#2456f0">3</text><text x="208" y="150" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#4b5468">channels</text><text x="388" y="128" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#2456f0">pgvector</text><text x="388" y="150" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#4b5468">memory per person</text>
+<line x1="28" y1="168" x2="552" y2="168" stroke="#e2e4ea"/>
+<text x="28" y="188" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#4b5468">Next.js · Supabase pgvector · Lark SDK</text>
+</svg>
