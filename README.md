@@ -1,33 +1,49 @@
-### 👋 Hello World, I'm Lee Chen Wei (Luis) 
+### Hi, I'm Luis (Lee Chen Wei)
 
-I am a **Full-stack Developer & AI Engineer** based in Malaysia. I build commercial-grade full-stack solutions, agentic automations, and metrics-driven LLM applications to scale business workflows.
+I build LLM systems and the full-stack apps around them. I'm based in Selangor, Malaysia.
 
-🚀 **Always Debugging | ⚙️ Automation Obsessed | 🪐 High-Execution Mindset**
+Right now I'm a contract full-stack and AI engineer at Inside Advisory. I build and maintain client SaaS apps on Next.js and Supabase. Before that I interned at Dell, where I built an agentless database monitoring system. I studied Computer Science (AI) at the University of Malaya and graduated with Distinction (CGPA 3.80).
 
----
-
-## 🛠️ Featured Projects
-
-*   **🤖 Self-Evaluating Agentic RAG `Open Source`**: An advanced RAG pipeline engineered with hybrid retrieval, parent-child chunking, and a LangGraph state loop, achieving **100% Hit@k and 1.0 MRR** via automated golden dataset evaluation. *(Python, LangChain, LangGraph, ChromaDB, Gemini 2.5 Flash)*
-*   **📈 WhatsApp Lead-Intelligence Platform `Commercial SaaS`**: An event-driven, queue-decoupled monorepo platform that ingests business WhatsApp chats, runs multimodal scoring (Whisper audio + Gemini vision), and surfaces real-time Next.js analytics with strict Redis cost-control throttling. *(TypeScript, Next.js 16, React 19, Hono, Supabase)*
-*   **🧠 Inside Assistant `Enterprise System`**: An internal enterprise knowledge RAG and action-routing agent leveraging `pgvector` hybrid search, boosting **Hit@10 from 60% to 100%** through versioned RAGAS evaluation, with tool-token routing across Lark and Google APIs. *(Next.js, Supabase, DeepSeek, Claude, Lark/Google APIs)*
+Portfolio, with a 3D version you can walk around in: **[luis-s-personal-web.vercel.app](https://luis-s-personal-web.vercel.app)**
 
 ---
 
-## 💻 Tech Stack Ecosystem
+### Things I've built
 
-*   **Frontend & Backend**: TypeScript, JavaScript, Next.js 16, React 19, Node.js, Hono.js, Python (FastAPI/Flask), Tailwind 4
-*   **Databases & Infra**: Supabase, PostgreSQL (pgvector, FTS), ChromaDB, Upstash Redis, Monorepo (npm-workspaces), Git
-*   **AI Engineering & LLMOps**: LangChain, LangGraph, Multi-Agent Workflows, RAGAS Framework, Golden Datasets Evaluation
+**[Self-Evaluating Agentic RAG](https://github.com/leechenwei/Agentic-RAG)** · [live demo](https://chenwei-rag.streamlit.app/) · [case study](https://luis-s-personal-web.vercel.app/projects/agentic-rag)\
+A RAG chatbot that can test itself. You keep a small answer key of questions, run an evaluation, and see Hit@k, MRR and refusal accuracy change when you change the pipeline. It uses hybrid retrieval (dense + BM25) by default. I also tried a cross-encoder reranker, but it scored lower on this data (MRR 0.89 against 0.94), so it ships switched off. The LLM judge agreed with my hand labels on 12 of 12 answers.\
+`Python` `LangGraph` `ChromaDB` `Gemini 2.5 Flash` `Streamlit`
+
+**Inside Assistant** (internal, Inside Advisory)\
+A company assistant that 8 to 10 staff used every day on WhatsApp, web and Lark: scheduling meetings, drafting documents and passing updates between teammates. Each person had their own memory (Supabase pgvector). I later moved it from a self-hosted Claude proxy to BytePlus to cut running costs.\
+`Next.js` `Supabase` `pgvector` `Lark SDK`
+
+**Client SaaS apps** (Inside Advisory)\
+3 apps delivered end to end on Next.js and Supabase, for AV/IoT, steel manufacturing and education. Together they bring in about RM5k a month. One of them is an ERP with 10+ modules and 20 daily users. I also maintain 3 older production systems: pest control, fire safety and concrete manufacturing.
+
+**[Task-oriented Dialogue System](https://github.com/leechenwei/TOD-for-Hotel-Booking)** (final year project)\
+A multi-turn booking assistant. Rasa handles the quick, common requests, and an LLM handles the messy ones. Results: 86.8% intent F1, 94.3% slot filling, 86.7% task completion.\
+`Python` `Flask` `Rasa`
+
+**[This portfolio](https://github.com/leechenwei/Luis-s-Personal-Web)**\
+Next.js, plus a first-person Three.js world with no downloaded assets, and a small RAG assistant that answers with citations.\
+`Next.js` `Three.js` `Gemini`
 
 ---
 
-### 📈 GitHub Stats
+### What I work with
 
-[![Luis's GitHub stats](https://github-readme-stats.vercel.app/api?username=leechenwei&show_icons=true&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
+**Daily:** TypeScript, Next.js, React, Supabase (Postgres, pgvector), Python\
+**AI:** LangGraph, RAG and its evaluation (Hit@k, MRR, LLM-as-judge), Claude, Gemini\
+**Also:** Hono, Electron, SQLite, GitHub Actions
 
----
+### Awards
 
-### 🤝 Connect with Me
-*   **LinkedIn**: [Lee Chen Wei (Luis)](https://www.linkedin.com/in/luislcw02/)
-*   **Email**: LuisLCW02@gmail.com
+- Dell Hack2Hire, Honorable Mention
+- UMHackathon, 2nd Runner-Up (Healthcare)
+- Programming League National, UM 2nd Runner-Up
+- Dean's List, 6 semesters
+
+### Reach me
+
+[LinkedIn](https://www.linkedin.com/in/luislcw02/) · LuisLCW02@gmail.com
