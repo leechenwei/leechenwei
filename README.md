@@ -1,4 +1,4 @@
-<a href="https://luis-s-personal-web.vercel.app">
+<a href="https://luislee6669.xyz">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
     <img src="assets/header-light.svg" width="100%" alt="Lee Chen Wei (Luis), Applied AI Engineer, Kuala Lumpur. An animated city skyline where office windows light up one by one.">
@@ -7,9 +7,9 @@
 
 I build LLM systems and the full-stack apps around them.
 
-Right now I'm a contract full-stack and AI engineer at Inside Advisory, where I build and maintain client SaaS apps on Next.js and Supabase. Before that I interned at Dell and built an agentless database monitoring system. I studied Computer Science (AI) at the University of Malaya and graduated with Distinction (CGPA 3.80).
+Right now I'm a full-stack and AI engineer at Inside Advisory, where I build and maintain client SaaS apps on Next.js and Supabase. Before that I interned at Dell and built an agentless database monitoring system. I studied Computer Science (AI) at the University of Malaya and graduated with Distinction (CGPA 3.80).
 
-My portfolio has a 3D version you can walk around in: **[luis-s-personal-web.vercel.app](https://luis-s-personal-web.vercel.app)**
+My portfolio: **[luislee6669.xyz](https://luislee6669.xyz)**. It has a [3D version](https://luislee6669.xyz/3d) you can walk around in, and [notes](https://luislee6669.xyz/notes) on how I decide what to build and how I work with AI.
 
 ### Things I've built
 
@@ -18,7 +18,7 @@ My portfolio has a 3D version you can walk around in: **[luis-s-personal-web.ver
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-assistant-dark.svg"><img src="assets/card-assistant-light.svg" width="49%" alt="Inside Assistant, internal and now retired: a company assistant on WhatsApp, web and Lark, used daily by 8 to 10 staff, with memory per person in pgvector."></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-saas-dark.svg"><img src="assets/card-saas-light.svg" width="49%" alt="Client SaaS apps at Inside Advisory: 3 apps built end to end and 3 more maintained. About RM5k a month, and an ERP with 10+ modules and 20 daily users."></picture>
 
-The RAG project has a [live demo](https://chenwei-rag.streamlit.app/) and a [case study](https://luis-s-personal-web.vercel.app/projects/agentic-rag) on why the reranker ships switched off.
+The RAG project has a [live demo](https://chenwei-rag.streamlit.app/) and a [case study](https://luislee6669.xyz/projects/agentic-rag) on why the reranker ships switched off.
 
 ### What I work with
 
